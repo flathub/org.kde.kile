@@ -39,8 +39,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/gnustep/tools-make/archive/make-2_9_3.tar.gz",
-                    "sha256": "aad12caecb0398b099f3b8b0282cecc3f01a9f371200641b2e1e535ae6ee2543",
+                    "url": "https://github.com/gnustep/tools-make/archive/make-2_9_4.tar.gz",
+                    "sha256": "0c523b3c6e2db4520e35248efcd81b58097ac160099afade63189cb37f50ffac",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 1220,
@@ -61,8 +61,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/gnustep/libs-base/archive/refs/tags/base-1_31_1.tar.gz",
-                    "sha256": "612e4415efc486c9e7017b00b28b0e122dc739d29b8e5d57ce79bf1a86a9862b",
+                    "url": "https://github.com/gnustep/libs-base/archive/refs/tags/base-1_32_0.tar.gz",
+                    "sha256": "01a2748b297971ae662decf8244913db339d6d396e0ad6e177e4aa80134059cc",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 9105,
@@ -259,8 +259,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs10071/ghostscript-10.07.1.tar.gz",
-                    "sha256": "2fc74362f9be6fae1b0a65d38fdcfd4f0b518cc3b07c5581fb661eb4d2e15251",
+                    "url": "https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs10081/ghostscript-10.08.1.tar.gz",
+                    "sha256": "a5e504299d3a605b86d7306d73f8be37a4531a492de2bccc22f4c3ff3b1c6594",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 1157,
@@ -338,8 +338,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://poppler.freedesktop.org/poppler-26.11.0.tar.xz",
-                    "sha256": "41c32680160addf5a8dd7a830e4869c01e9f6bee1abb91e44fabd1ba9d7828fb",
+                    "url": "https://poppler.freedesktop.org/poppler-26.12.0.tar.xz",
+                    "sha256": "1c15f3b4ce790e30bc3c4d32d98efb068a4d48701820ea377d257ced083be024",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 3686,
@@ -416,8 +416,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/libkexiv2-26.08.3.tar.xz",
-                    "sha256": "7f4a9daa7bc050d8350ee4d5feb207121e31988de0c9883478d9fbde55bed927",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/libkexiv2-26.12.0.tar.xz",
+                    "sha256": "538b1c48faa05aa0c2d5775c95e39399963f7f76e4109396302aa49ef9414b95",
                     "x-checker-data": {
                         "is-important": true,
                         "type": "anitya",
@@ -439,8 +439,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kdegraphics-mobipocket-26.08.3.tar.xz",
-                    "sha256": "ea5d978c66332fd377f97d683b4c3902133f22b7aec586fcc9e810307f2f1f38",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kdegraphics-mobipocket-26.12.0.tar.xz",
+                    "sha256": "862137f40ac3daef29fb3cd83065373b70cb55aa42c3153a5b95aeaa4ac8daf7",
                     "x-checker-data": {
                         "is-important": true,
                         "type": "anitya",
@@ -461,8 +461,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/OpenPrinting/cups/releases/download/v2.4.20/cups-2.4.20-source.tar.gz",
-                    "sha256": "ab4d9cd7f3e58060091d2b24972223d6401675f11c49b65abf4f6ef31dea22ff",
+                    "url": "https://github.com/OpenPrinting/cups/releases/download/v2.4.21/cups-2.4.21-source.tar.gz",
+                    "sha256": "7ec48cf2a818266a31f8c38cb4c986c689f7776605de83b352a55e7281bea70f",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 380,
@@ -555,8 +555,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/okular-26.08.3.tar.xz",
-                    "sha256": "8db527297b4e6aa17b3063739f8e1a4fe206691428ffc4ff544053e111187412",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/okular-26.12.0.tar.xz",
+                    "sha256": "f082e32237f241631ff57e0bda49892450dea4d12f0ab305f5bee19f58243e0c",
                     "x-checker-data": {
                         "is-important": true,
                         "type": "anitya",
@@ -576,8 +576,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/konsole-26.08.3.tar.xz",
-                    "sha256": "3189d1d048300fbe0628eab001b8ea11bfd6fe4fb6c0bbabc7c5aa0461dad430",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/konsole-26.12.0.tar.xz",
+                    "sha256": "91713d56582b28da2545a12498791a40e53ffa1387945e2f23ace7b99ec3e3aa",
                     "x-checker-data": {
                         "is-important": true,
                         "type": "anitya",
@@ -607,8 +607,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/ImageMagick/ImageMagick/archive/refs/tags/7.1.2-35.tar.gz",
-                    "sha256": "40b6fefa88fe16ca5a4b3d3db5133eaebfb0157f21f98530bde8aec5dd5b0776",
+                    "url": "https://github.com/ImageMagick/ImageMagick/archive/refs/tags/7.1.2-37.tar.gz",
+                    "sha256": "197726f9d5834a74efcf31846edcada92ff9a939045916c1a2b267d5830fadb0",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 1372,
